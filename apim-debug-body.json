@@ -1,0 +1,5 @@
+{
+  "credentialsExpireAfter": "PT1H",
+  "apiId": "/subscriptions/f579f912-2b09-445e-ad13-7b003927ad3e/resourceGroups/20260804-fdry-apim/providers/Microsoft.ApiManagement/service/apim-fdry-test/apis/fdry",
+  "purposes": ["tracing"]
+}

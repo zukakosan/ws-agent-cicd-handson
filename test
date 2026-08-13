@@ -1,0 +1,1 @@
+curl -X POST "https://$OPENAI_FQDN/openai/responses?api-version=2025-04-01-preview" -H "Content-Type: application/json" -H "Authorization: Bearer $TOKEN" -d '{"model": "gpt-5-mini", "input": "I am going to Paris, what should I see?", "max_output_tokens": 5000}'

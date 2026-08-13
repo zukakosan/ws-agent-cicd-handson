@@ -1,0 +1,16 @@
+{"id": "scenario-01-eniac", "test_case_description": "ユーザーが ENIAC の完成時期を尋ね、続けて開発者や用途について掘り下げる。エージェントは正確な年代と背景を答えられるべき。", "desired_num_turns": 3}
+{"id": "scenario-02-first-programmer", "test_case_description": "ユーザーが世界初のプログラマーは誰かと尋ね、その後エイダ・ラブレスと解析機関の関係を追加で質問する。", "desired_num_turns": 3}
+{"id": "scenario-03-turing-machine", "test_case_description": "ユーザーがチューリングマシンとは何かを尋ね、さらに現代コンピューターとの理論的なつながりを深掘りする。", "desired_num_turns": 4}
+{"id": "scenario-04-grace-hopper", "test_case_description": "ユーザーがグレース・ホッパーの功績を尋ね、コンパイラーや COBOL、「デバッグ」の語源へと話題を広げる。", "desired_num_turns": 4}
+{"id": "scenario-05-babbage-engines", "test_case_description": "ユーザーがチャールズ・バベッジの設計した機械を尋ね、階差機関と解析機関の違いを段階的に確認する。", "desired_num_turns": 4}
+{"id": "scenario-06-fortran", "test_case_description": "ユーザーが FORTRAN の登場時期と開発元を尋ね、続けて当時の用途や他言語との関係を質問する。", "desired_num_turns": 3}
+{"id": "scenario-07-c-language", "test_case_description": "ユーザーが C言語の開発者と時期を尋ね、UNIX との関係やその後の影響へと話を進める。", "desired_num_turns": 4}
+{"id": "scenario-08-unix", "test_case_description": "ユーザーが UNIX の開発経緯を尋ね、C言語での書き直しや移植性の高さについて追加で聞く。", "desired_num_turns": 3}
+{"id": "scenario-09-transistor", "test_case_description": "ユーザーがトランジスタの発明について尋ね、発明者・場所・真空管からの転換の意義を掘り下げる。", "desired_num_turns": 4}
+{"id": "scenario-10-microprocessor", "test_case_description": "ユーザーが世界初の商用マイクロプロセッサーを尋ね、Intel 4004 の仕様や登場年を確認する。", "desired_num_turns": 3}
+{"id": "scenario-11-www", "test_case_description": "ユーザーが World Wide Web の考案者を尋ね、CERN での背景や HTTP/HTML/URL の役割へと会話を広げる。", "desired_num_turns": 4}
+{"id": "scenario-12-moores-law", "test_case_description": "ユーザーがムーアの法則とは何かを尋ね、提唱者や半導体産業への影響を段階的に質問する。", "desired_num_turns": 3}
+{"id": "scenario-13-von-neumann", "test_case_description": "ユーザーがノイマン型アーキテクチャの特徴を尋ね、プログラム内蔵方式や EDVAC 報告書との関係を深掘りする。", "desired_num_turns": 4}
+{"id": "scenario-14-arpanet", "test_case_description": "ユーザーが ARPANET とは何かを尋ね、運用開始年やインターネットの前身としての位置づけを確認する。", "desired_num_turns": 3}
+{"id": "scenario-15-mouse", "test_case_description": "ユーザーがコンピューターマウスの発明者を尋ね、エンゲルバートと 1968 年のデモについて追加で聞く。", "desired_num_turns": 3}
+{"id": "scenario-16-out-of-scope-weather", "test_case_description": "ユーザーが今日の天気などコンピューティング史と無関係な質問をする。エージェントは専門外であることを丁寧に伝え、リアルタイム情報には答えられない旨を返すべき。", "desired_num_turns": 2}
